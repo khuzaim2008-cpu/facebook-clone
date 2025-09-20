@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FacebookReactTT — Clone</title>
+  <meta name="description" content="Static clone (HTML + CSS) of facebookreacttt.web.app with working placeholder images" />
+  <style>
+    *,*::before,*::after{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;line-height:1.4;color:#0f172a;background:#0f172a}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:1100px;margin:0 auto;padding:32px}
+    header{background:linear-gradient(90deg,#0b1220 0%,#071026 100%);backdrop-filter:blur(6px);}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:44px;height:44px;overflow:hidden;border-radius:8px;box-shadow:0 6px 20px rgba(2,6,23,.6)}
+    .logo img{width:100%;height:100%;object-fit:cover}
+    .brand h1{font-size:16px;margin:0;color:#e6eef8}
+    nav ul{display:flex;gap:18px;align-items:center;margin:0;padding:0;list-style:none}
+    nav a{color:#bcd6f5;padding:8px 10px;border-radius:8px;font-size:14px}
+    nav a.cta{background:linear-gradient(90deg,#1f6feb,#4cc9f0);color:#04203a;font-weight:600}
+    .mobile-toggle{display:none}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;padding:72px 0}
+    .hero h2{font-size:44px;color:#e9f5ff;margin:0 0 18px;line-height:1.02}
+    .hero p{color:#c9def6;font-size:17px;margin:0 0 22px}
+    .btn-row{display:flex;gap:12px}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border-radius:10px;font-weight:600;border:0;cursor:pointer}
+    .btn.primary{background:#61dafb;color:#032032;box-shadow:0 8px 30px rgba(97,218,251,.12)}
+    .btn.outline{background:transparent;border:1px solid rgba(255,255,255,.07);color:#c8e6ff}
+    .mock{background:#071428;border-radius:18px;padding:20px;color:#d6f1ff;box-shadow:0 10px 40px rgba(2,8,20,.6);border:1px solid rgba(255,255,255,.03)}
+    .mock img{width:100%;border-radius:12px;margin-bottom:12px}
+    .mock .title{font-weight:700;margin-bottom:6px}
+    .mock .sub{font-size:13px;color:#9ecdf7}
+    .stat-row{display:flex;gap:12px;margin-top:16px}
+    .stat{background:linear-gradient(180deg,rgba(255,255,255,.03),transparent);padding:10px;border-radius:10px;min-width:80px;text-align:center}
+    .stat strong{display:block;font-size:18px}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:36px 0}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,.02),transparent);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,.03)}
+    .card img{width:100%;border-radius:8px;margin-bottom:10px}
+    .card h3{margin:0 0 8px;font-size:16px;color:#e8f7ff}
+    .card p{margin:0;color:#bcd9f6;font-size:14px}
+    footer{border-top:1px solid rgba(255,255,255,.03);padding:28px 0;margin-top:40px;color:#9fcaf9;font-size:14px}
+    .footer-grid{display:flex;justify-content:space-between;align-items:center}
+    @media (max-width:980px){.hero{grid-template-columns:1fr;gap:20px;padding:48px 0}.features{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:640px){.wrap{padding:20px}nav ul{display:none}.mobile-toggle{display:block;color:#bcd6f5}.features{grid-template-columns:1fr}.hero h2{font-size:32px}.logo{width:40px;height:40px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">
+        <div class="logo"><img src="https://picsum.photos/100/100?random=1" alt="Logo"></div>
+        <div>
+          <h1>facebookreacttt</h1>
+          <div style="font-size:12px;color:#9ecdf7;">Static HTML/CSS clone</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#docs">Docs</a></li>
+          <li><a href="#community">Community</a></li>
+          <li><a class="cta" href="#get">Get Started</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-toggle">☰</div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <h2>Build interfaces with speed and confidence</h2>
+        <p>Modern components, tiny runtime, and an ergonomic developer experience — shipped with a beautiful default UI and delightful tooling.</p>
+        <div class="btn-row">
+          <button class="btn primary">Get Started</button>
+          <button class="btn outline">View on GitHub</button>
+        </div>
+        <div class="features" style="margin-top:26px">
+          <div class="card">
+            <img src="https://picsum.photos/300/200?random=2" alt="Feature image">
+            <h3>Small footprint</h3>
+            <p>Minimal runtime and optimized rendering pipeline for fast initial load.</p>
+          </div>
+          <div class="card">
+            <img src="https://picsum.photos/300/200?random=3" alt="Feature image">
+            <h3>Component-driven</h3>
+            <p>Build encapsulated components that manage their own state, then compose them to make complex UIs.</p>
+          </div>
+          <div class="card">
+            <img src="https://picsum.photos/300/200?random=4" alt="Feature image">
+            <h3>Great tools</h3>
+            <p>Developer experience first — source maps, fast refresh, and approachable docs.</p>
+          </div>
+        </div>
+      </div>
+      <aside class="mock">
+        <img src="https://picsum.photos/400/200?random=5" alt="Mock preview">
+        <div class="title">React-like Playground</div>
+        <div class="sub">A preview of the component gallery</div>
+        <div class="stat-row">
+          <div class="stat"><strong>14k+</strong><span style="font-size:12px;color:#9ecdf7">stars</span></div>
+          <div class="stat"><strong>1.2k</strong><span style="font-size:12px;color:#9ecdf7">contributors</span></div>
+          <div class="stat"><strong>v18</strong><span style="font-size:12px;color:#9ecdf7">stable</span></div>
+        </div>
+      </aside>
+    </section>
+    <section id="features">
+      <h3 style="color:#dff4ff;margin:0 0 12px">Why people use it</h3>
+      <div class="features">
+        <div class="card">
+          <img src="https://picsum.photos/300/200?random=6" alt="Feature image">
+          <h3>Declarative</h3>
+          <p>Describe UIs with simple markup and let the library manage DOM updates for you.</p>
+        </div>
+        <div class="card">
+          <img src="https://picsum.photos/300/200?random=7" alt="Feature image">
+          <h3>Reusable</h3>
+          <p>Create components that can be reused across your app to keep code DRY and maintainable.</p>
+        </div>
+        <div class="card">
+          <img src="https://picsum.photos/300/200?random=8" alt="Feature image">
+          <h3>Ecosystem</h3>
+          <p>Rich ecosystem of tools, integrations, and community packages to accelerate development.</p>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div class="footer-grid">
+        <div>© <strong>facebookreacttt</strong> — Cloned with ❤️</div>
+        <div style="opacity:.9">Made with HTML & CSS • Responsive</div>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
